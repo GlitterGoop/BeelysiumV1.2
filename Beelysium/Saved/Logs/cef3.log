@@ -1,5 +1,32 @@
-[10388:13596:1025/133655.015:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[10388:16488:1025/133655.127:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[10388:13596:1025/133655.273:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[24584:1128:1025/133659.683:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-470907AC9B42E7460F8EDE7590B1677C will be ignored
-[10388:13596:1025/153822.957:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[21968:16904:1129/111716.875:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[21968:9536:1129/111719.395:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[21968:16904:1129/111719.691:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[14576:9740:1129/111747.524:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-890C590FECB407A772E3C4AB0604FBFA will be ignored
+[17376:12728:1129/111754.995:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17376:1144:1129/111755.531:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17376:1144:1129/111755.541:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17376:1144:1129/111755.550:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21968:16904:1129/111757.944:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[21968:16904:1129/111757.944:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[21968:16904:1129/111757.944:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[21968:16904:1129/111757.944:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[21968:17472:1129/111821.965:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[16524:20744:1129/111823.219:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16524:11900:1129/111823.974:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16524:11900:1129/111823.975:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16524:11900:1129/111823.975:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16524:20744:1129/111827.843:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21968:16904:1129/112100.132:ERROR:browser_info_manager.cc(781)] Timeout of new browser info response for frame B-E763AD5DB27CBC13B0CE1B39F6C126B9 (has_rfh=1)
+[4688:3260:1129/112101.043:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[4688:3260:1129/112101.048:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[6572:18680:1129/113200.055:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[6572:18680:1129/113201.793:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[6572:18680:1129/113355.161:WARNING:spdy_session.cc(2717)] Received RST for invalid stream3
+[21968:16904:1129/181030.057:ERROR:device_event_log_impl.cc(196)] [18:10:29.785] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[21968:16904:1129/181033.236:ERROR:device_event_log_impl.cc(196)] [18:10:32.952] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[21968:16904:1129/182214.863:ERROR:device_event_log_impl.cc(196)] [18:22:14.559] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[21968:16904:1129/233128.169:ERROR:device_event_log_impl.cc(196)] [23:31:27.916] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[21968:16904:1129/234804.049:ERROR:device_event_log_impl.cc(196)] [23:48:03.792] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[21968:16904:1129/234807.151:ERROR:device_event_log_impl.cc(196)] [23:48:06.870] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[6572:25468:1129/234908.019:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[21968:23024:1129/234908.028:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
